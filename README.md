@@ -1,46 +1,11 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Profile Banner" width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/vienna-night.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/vienna-day.webp" />
+  <img src="./assets/vienna-night.webp" width="100%" alt="An illustration of Kenny and his dog Levi looking out over Vienna from a rooftop." />
+</picture>
 
-# Hi, I'm Kenny Güçlü 👋
+**I'm Kenny**, a software engineer in Vienna. That's my dog, Levi.
 
-[![Location](https://img.shields.io/badge/Location-Vienna%2C%20Austria-blue)](https://www.webton.at/)
-[![Role](https://img.shields.io/badge/Role-CTO%20%26%20Co--Founder-6f42c1)](https://www.webton.at/)
-[![Company](https://img.shields.io/badge/Company-Webton%20e.U.-0a7ea4)](https://www.webton.at/)
+I build web apps at [Webton](https://www.webton.at/) and developer tools at [Tectara Systems](https://www.tectara-systems.at/). Lately I've been experimenting with coding agents and seeing what I can run locally on 16 GB of VRAM.
 
-CTO & Co-Founder at **Webton e.U.**.  
-I build practical software systems focused on **automation, AI-enabled operations, and business execution**.
-
----
-
-## 🚀 Focus
-- AI workflow systems for delivery speed and reliability
-- Business-oriented software automation
-- Scalable fullstack architecture for products and client projects
-- Operational standards: issue-first, validation-first, production-ready
-
-## 🧩 Core work domains
-- **Internal Webton Systems** (operations, automation, AI workflows)
-- **Client Delivery Projects** (web/app/software solutions)
-- **AI-assisted Engineering** (workflow design, coding acceleration, reliability loops)
-
-## ⚙️ Tech I use often
-`TypeScript` `React` `Next.js` `Vite` `Node.js` `Python` `Docker` `Supabase` `Firebase`
-
-## 🛠️ Working principles
-- Clear priorities and execution discipline
-- Small validated slices over big-bang changes
-- Documentation + runbooks that stay useful in practice
-- Practical ROI over hype
-
-## 🤝 Connect
-- 🌐 https://www.webton.at/
-- 📍 Vienna, Austria
-
----
-
-> Building software that creates measurable business value.
-
-<p align="center">
-  <img src="assets/webton-logo.png" alt="Webton Logo" width="220" />
-</p>
+[Vercel Templates Discovery](https://github.com/imKXNNY/vercel-templates-discovery) (archived)
